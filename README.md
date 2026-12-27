@@ -76,4 +76,4 @@ Pretrained weights if available, field-photo testing, a re-check for same-leaf l
 - Paszke, A. et al. (2019). PyTorch. NeurIPS.
 
 ## Acknowledgements
-Built for the Bleep Education internship. Code was written with the help of an AI assistant (Claude); the author is responsible for understanding and defending it.
+Built for the Bleep Education internship.
